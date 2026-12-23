@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget Dark Theme Colors -->
+    <color name="widget_card_bg">#1D2230</color>
+    <color name="widget_card_stroke">#5E4B9E</color>
+    <color name="widget_header_start">#4B388C</color>
+    <color name="widget_header_end">#2C205C</color>
+    <color name="widget_control_bg">#2B2446</color>
+    <color name="widget_control_start">#3D3363</color>
+    <color name="widget_control_end">#221B3B</color>
+    <color name="widget_control_stroke">#4C3A84</color>
+    <color name="widget_control_bevel_highlight">#4D9E88EE</color>
+    <color name="widget_control_bevel_shadow">#880B0818</color>
+    <color name="widget_text_primary">#EDF2FA</color>
+    <color name="widget_text_secondary">#A8B3C8</color>
+    <color name="widget_accent">#9A7FF5</color>
+    <color name="widget_pink">#F48EC5</color>
+    <color name="widget_progress_track">#2E3548</color>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Widget Light Theme Colors -->
+    <color name="widget_card_bg">#EDF2FA</color>
+    <color name="widget_card_stroke">#C4B5FD</color>
+    <color name="widget_header_start">#9375EB</color>
+    <color name="widget_header_end">#6E4FD0</color>
+    <color name="widget_control_bg">#E0E8F5</color>
+    <color name="widget_control_start">#F3F7FD</color>
+    <color name="widget_control_end">#D2DCEE</color>
+    <color name="widget_control_stroke">#CBD6EB</color>
+    <color name="widget_control_bevel_highlight">#CCFFFFFF</color>
+    <color name="widget_control_bevel_shadow">#449FB0CC</color>
+    <color name="widget_text_primary">#1E2430</color>
+    <color name="widget_text_secondary">#5C687E</color>
+    <color name="widget_accent">#7C5CE6</color>
+    <color name="widget_pink">#F072B6</color>
+    <color name="widget_progress_track">#D4DCEE</color>
+</resources>

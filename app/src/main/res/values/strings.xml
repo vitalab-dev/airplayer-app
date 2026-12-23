@@ -1,0 +1,182 @@
+<resources>
+    <string name="app_name">AirPlayer</string>
+
+    <!-- Навигация и основные экраны -->
+    <string name="cd_settings_button">Открыть настройки</string>
+    <string name="cd_back_button">Назад</string>
+    <string name="cd_app_logo">Логотип AirPlayer</string>
+    <string name="cd_album_art">Обложка трека</string>
+    <string name="cd_play_pause">Воспроизведение или пауза</string>
+    <string name="cd_previous_track">Предыдущий трек</string>
+    <string name="cd_next_track">Следующий трек</string>
+    <string name="cd_repeat_mode">Режим повтора или перемешивания</string>
+    <string name="cd_scan_library">Сканировать медиатеку</string>
+    <string name="cd_search_button">Поиск треков</string>
+    <string name="cd_equalizer_button">Эквалайзер</string>
+    <string name="cd_sleep_timer">Таймер сна</string>
+    <string name="cd_toggle_library_peek">Открыть или скрыть библиотеку</string>
+    <string name="cd_favorite_toggle">Добавить или убрать из избранного</string>
+    <string name="cd_track_menu">Действия с треком</string>
+    <string name="cd_playlist_menu">Действия с плейлистом</string>
+    <string name="cd_folder_menu">Действия с папкой</string>
+    <string name="cd_folder_expand">Раскрыть или свернуть подпапки</string>
+    <string name="cd_clear_search">Очистить поиск</string>
+
+    <!-- Главный экран плеера и мини-плеер -->
+    <string name="player_title">AirPlayer</string>
+    <string name="player_subtitle_ready">Выберите трек для воспроизведения</string>
+    <string name="player_placeholder_headline">Плеер настроен</string>
+    <string name="player_placeholder_description">Базовая архитектура, база Room, DataStore и фоновый сервис воспроизведения активны.</string>
+    <string name="player_status_service_connected">Сервис воспроизведения подключён</string>
+    <string name="player_status_service_connecting">Подключение к сервису воспроизведения…</string>
+    <string name="player_tracks_count">Треков в библиотеке: %1$d</string>
+    <string name="player_scan_device_button">Сканировать аудио</string>
+    <string name="player_open_settings_button">Настройки</string>
+    <string name="player_permission_rationale">Разрешите доступ к аудиофайлам, чтобы AirPlayer мог находить и воспроизводить музыку с устройства.</string>
+    <string name="player_permission_denied">Доступ к аудиофайлам отклонён. Вы сможете подключить папки вручную через SAF.</string>
+    <string name="player_scan_completed">Найдено треков: %1$d</string>
+    <string name="player_no_track_selected">Трек не выбран</string>
+    <string name="player_unknown_artist">Неизвестный исполнитель</string>
+    <string name="player_bass_label">Бас</string>
+    <string name="player_bass_plus_label">Бас +</string>
+
+    <!-- Эквалайзер -->
+    <string name="eq_title">Эквалайзер</string>
+    <string name="eq_preset_rock">Рок</string>
+    <string name="eq_preset_pop">Поп</string>
+    <string name="eq_preset_jazz">Джаз</string>
+    <string name="eq_preset_classic">Классика</string>
+    <string name="eq_preset_electro">Электро</string>
+    <string name="eq_preset_reset">Сброс</string>
+
+    <!-- Режимы повтора и перемешивания -->
+    <string name="mode_repeat_off">Повтор выключен</string>
+    <string name="mode_repeat_all">Повтор всей очереди</string>
+    <string name="mode_repeat_one">Повтор текущего трека</string>
+    <string name="mode_shuffle">Случайный порядок</string>
+
+    <!-- Панель библиотеки -->
+    <string name="library_peek_title">Библиотека треков</string>
+    <string name="library_peek_count">%1$d треков</string>
+    <string name="library_tab_all">Все</string>
+    <string name="library_tab_favorites">Любимое</string>
+    <string name="library_tab_playlists">Плейлисты</string>
+    <string name="library_tab_folders">Папки</string>
+    <string name="library_search_hint">Поиск по трекам, артистам, папкам…</string>
+    <string name="library_search_empty">Ничего не найдено</string>
+    <string name="library_search_empty_hint">Попробуйте изменить поисковый запрос</string>
+    <string name="library_grant_permission_button">Разрешить доступ</string>
+    <string name="library_rescan_button">Обновить медиатеку</string>
+    <string name="library_all_empty_title">Треки не найдены</string>
+    <string name="library_all_empty_hint">Нажмите «Сканировать аудио» или добавьте папку во вкладке «Папки»</string>
+    <string name="library_favorites_empty_title">В избранном пока пусто</string>
+    <string name="library_favorites_empty_hint">Нажмите на сердечко рядом с треком, чтобы добавить его в «Любимое»</string>
+
+    <!-- Меню треков, плейлисты и SAF-папки -->
+    <string name="menu_add_to_playlist">Перенести в плейлист</string>
+    <string name="menu_remove_from_playlist">Убрать из плейлиста</string>
+    <string name="menu_rename">Переименовать</string>
+    <string name="menu_delete">Удалить</string>
+    <string name="action_play_all">Играть все</string>
+    <string name="action_create">Создать</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_add_to_playlist_title">Перенести в плейлист</string>
+    <string name="playlist_add_button">Плейлист</string>
+    <string name="playlist_create_inline_button">Создать плейлист</string>
+    <string name="playlist_create_title">Новый плейлист</string>
+    <string name="playlist_rename_title">Переименовать плейлист</string>
+    <string name="playlist_name_hint">Название плейлиста</string>
+    <string name="playlists_empty_title">Плейлистов пока нет</string>
+    <string name="playlists_empty_hint">Создайте первый плейлист для любимых подборок</string>
+    <string name="playlist_tracks_empty">В плейлисте нет треков</string>
+    <string name="playlist_tracks_empty_hint">Откройте меню ⋮ у любого трека и выберите «Перенести в плейлист»</string>
+    <string name="folder_add_button">Папка</string>
+    <string name="folder_play_single">Воспроизвести папку</string>
+    <string name="folder_play_recursive">Воспроизвести с подпапками</string>
+    <string name="folder_play_recursive_short">С подпапками</string>
+    <string name="folder_delete_menu">Удалить папку</string>
+    <string name="folder_count_with_subfolders">%1$d треков • всего %2$d</string>
+    <string name="folders_empty_title">Папки не подключены</string>
+    <string name="folders_empty_hint">Нажмите «Папка», чтобы выбрать директорию через системный проводник SAF</string>
+    <string name="folder_tracks_empty">В этой папке нет аудиофайлов</string>
+    <string name="folder_tracks_empty_hint">Выберите «С подпапками» или откройте вложенную папку из дерева</string>
+    <string name="dialog_delete_track_title">Удалить файл?</string>
+    <string name="dialog_delete_track_message">Трек «%1$s» будет удалён с устройства и из библиотеки. Это действие нельзя отменить.</string>
+    <string name="dialog_delete_playlist_title">Удалить плейлист?</string>
+    <string name="dialog_delete_playlist_message">Плейлист «%1$s» будет удалён. Аудиофайлы на устройстве сохранятся.</string>
+    <string name="dialog_delete_folder_title">Удалить папку?</string>
+    <string name="dialog_delete_folder_message">Папка «%1$s» и её треки будут убраны из библиотеки AirPlayer. Файлы на устройстве не удаляются.</string>
+    <string name="toast_added_to_playlist">Трек добавлен в плейлист</string>
+    <string name="toast_already_in_playlist">Трек уже в этом плейлисте</string>
+    <string name="toast_playlist_created">Плейлист создан</string>
+    <string name="toast_playlist_empty">В этом плейлисте пока нет треков</string>
+    <string name="toast_folder_empty">В выбранной папке нет треков</string>
+    <string name="toast_saf_folder_added">Папка добавлена, треков: %1$d</string>
+    <string name="toast_saf_folder_added_ok">Папка добавлена</string>
+    <string name="toast_saf_folder_empty">В папке не найдено аудиофайлов</string>
+    <string name="toast_saf_folder_error">Не удалось просканировать папку</string>
+    <string name="toast_track_deleted">Файл удалён</string>
+    <string name="toast_track_delete_failed">Не удалось удалить файл</string>
+
+    <!-- Таймер сна -->
+    <string name="sleep_timer_title">Таймер сна</string>
+    <string name="sleep_timer_subtitle_off">Таймер выключен</string>
+    <string name="sleep_timer_subtitle_end_of_track">Остановится после окончания трека</string>
+    <string name="sleep_timer_subtitle_remaining">Пауза через %1$s</string>
+    <string name="sleep_timer_15_min">15 мин</string>
+    <string name="sleep_timer_30_min">30 мин</string>
+    <string name="sleep_timer_45_min">45 мин</string>
+    <string name="sleep_timer_60_min">60 мин</string>
+    <string name="sleep_timer_end_of_track">До конца трека</string>
+    <string name="sleep_timer_off">Выключить</string>
+    <string name="sleep_timer_toast_minutes">Таймер сна установлен на %1$d мин</string>
+    <string name="sleep_timer_toast_end_of_track">Воспроизведение остановится в конце трека</string>
+    <string name="sleep_timer_toast_off">Таймер сна выключен</string>
+
+    <!-- Экран настроек -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme_section">Тема оформления</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_system">Системная</string>
+
+    <!-- Резервное копирование SAF -->
+    <string name="settings_backup_section">Резервная копия</string>
+    <string name="settings_backup_description">Сохраняйте и восстанавливайте плейлисты, избранные треки и параметры эквалайзера в локальный JSON-файл через системный проводник SAF.</string>
+    <string name="settings_export_json">Экспорт резервной копии</string>
+    <string name="settings_import_json">Импорт резервной копии</string>
+    <string name="settings_backup_export_success">Резервная копия сохранена</string>
+    <string name="settings_backup_export_error">Не удалось сохранить резервную копию</string>
+    <string name="settings_backup_import_success">Резервная копия восстановлена</string>
+    <string name="settings_backup_import_error">Не удалось восстановить копию: неверный файл</string>
+
+    <!-- История изменений -->
+    <string name="settings_changelog_section">История изменений</string>
+    <string name="settings_changelog_toggle_expand">Развернуть историю изменений</string>
+    <string name="settings_changelog_toggle_collapse">Свернуть историю изменений</string>
+    <string name="changelog_v1_0_0_title">Версия 1.0.0 • Первый публичный релиз</string>
+    <string name="changelog_v1_0_0_body">Автономное воспроизведение аудио (100% офлайн), сканирование MediaStore и подключение папок через SAF, 5-полосный эквалайзер с пресетами и независимыми переключателями «Бас» / «Бас +», таймер сна, плейлисты, резервное копирование в JSON, виджет рабочего стола и светлая, тёмная и системная темы.</string>
+
+    <!-- О приложении -->
+    <string name="settings_about_section">О приложении • vitalab-dev</string>
+    <string name="settings_about_guide_title">Краткое руководство</string>
+    <string name="settings_about_guide_body">1. Нажмите «Сканировать аудио», чтобы найти локальную музыку из памяти устройства.\n2. Выбирайте светлую, тёмную или системную неоморфную тему.\n3. Фоновый сервис Media3 сохраняет воспроизведение при сворачивании и отображает уведомление.\n4. Используйте встроенный эквалайзер и усиление низких частот «Бас» / «Бас +» для точной настройки звучания.</string>
+    <string name="settings_about_version_label">Версия</string>
+    <string name="settings_about_developer_label">Разработчик</string>
+    <string name="settings_about_developer_value">vitalab-dev</string>
+    <string name="settings_privacy_policy_button">Политика конфиденциальности</string>
+    <string name="privacy_policy_title">Политика конфиденциальности</string>
+    <string name="privacy_policy_body">AirPlayer работает на 100% автономно (offline) на вашем устройстве.\n\n• Все списки треков, папки, плейлисты и настройки эквалайзера хранятся исключительно в локальной базе данных Room и Preferences DataStore.\n• Приложение не отправляет телеметрию, аналитику, метаданные файлов или личные данные на внешние серверы.\n• Доступ к аудиофайлам (READ_MEDIA_AUDIO) и выбранным папкам (SAF) используется только для чтения и воспроизведения вашей локальной музыки.</string>
+    <string name="dialog_close">Закрыть</string>
+
+    <!-- Уведомление плеера и виджет -->
+    <string name="notification_channel_name">Воспроизведение AirPlayer</string>
+    <string name="notification_channel_description">Управление воспроизведением музыки в фоне</string>
+    <string name="notification_action_favorite">Любимое</string>
+    <string name="notification_action_favorite_add">В любимое</string>
+    <string name="notification_action_favorite_remove">Убрать из любимого</string>
+    <string name="notification_action_repeat">Повтор</string>
+    <string name="widget_description">Компактный и расширенный плеер AirPlayer для рабочего стола (4×1 — 4×3)</string>
+</resources>

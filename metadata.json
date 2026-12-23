@@ -1,0 +1,6 @@
+{
+  "name": "AirPlayer",
+  "description": "Локальный неоморфный аудиоплеер для Android с поддержкой папок, плейлистов, эквалайзера и визуализации звука.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

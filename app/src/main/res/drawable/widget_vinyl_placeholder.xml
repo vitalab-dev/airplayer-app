@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Outer metallic lavender-to-steel-blue vinyl disc -->
+    <path android:pathData="M48,4 A44,44 0 1,1 47.99,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="88"
+                android:endY="88"
+                android:startX="8"
+                android:startY="8"
+                android:type="linear">
+                <item
+                    android:color="#9E8CEB"
+                    android:offset="0.0" />
+                <item
+                    android:color="#7B93CA"
+                    android:offset="0.5" />
+                <item
+                    android:color="#6F86BF"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle vinyl grooves -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,10 A38,38 0 1,1 47.99,10 Z"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="1" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,16 A32,32 0 1,1 47.99,16 Z"
+        android:strokeColor="#28FFFFFF"
+        android:strokeWidth="1" />
+
+    <!-- White inner bezel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,23 A25,25 0 1,1 47.99,23 Z" />
+
+    <!-- Pink-to-purple center label -->
+    <path android:pathData="M48,26 A22,22 0 1,1 47.99,26 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="68"
+                android:endY="68"
+                android:startX="28"
+                android:startY="28"
+                android:type="linear">
+                <item
+                    android:color="#F072B6"
+                    android:offset="0.0" />
+                <item
+                    android:color="#7C5CE6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center spindle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,43 A5,5 0 1,1 47.99,43 Z" />
+</vector>
