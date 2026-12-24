@@ -1,4 +1,6 @@
 # AirPlayer
+[English ↓](#english)
+
 
 Офлайн-аудиоплеер для Android на **Kotlin**, **Jetpack Compose** и **Material 3** с неоморфным интерфейсом.
 
@@ -43,3 +45,18 @@
 - **Политика конфиденциальности:** https://vitalab-dev.github.io/airplayer-privacy/
 - **Разработчик:** `vitalab-dev` (`vitalab.dev@gmail.com`)
 - **Лицензия:** MIT
+
+## English
+
+**AirPlayer** is a lightweight, 100% offline neumorphic Android audio player built with **Kotlin**, **Jetpack Compose**, and **Material 3**.
+
+- **100% offline** — no `INTERNET` permission, no ads, trackers, or analytics
+- **AndroidX Media3 (ExoPlayer)** with background `MediaSessionService` (lock screen, headset, and Bluetooth controls)
+- **MediaStore + SAF** — local folders and SD cards (`MP3`, `FLAC`, `WAV`, `OGG`, `M4A`, `AAC`, `OPUS`, `WMA`, `ALAC`)
+- **5-band equalizer (±12 dB)** with 5 presets, reset, **Bass** (`BassBoost`), and **Bass+** (`LoudnessEnhancer`)
+- **Sleep timer** (15/30/45/60 min or end of track), repeat & shuffle persistence
+- **JSON backup & restore** (`airplayer_backup.json`) for playlists, favorites, and settings
+- **Home-screen widgets** (4×1, 4×2, 4×3) · **Light, Dark & System themes** · **MIT License** · **~6.9 MB APK** (Android 10+)
+
+Download the latest signed APK + `SHA256SUMS` from [Releases](https://github.com/vitalab-dev/airplayer-app/releases) (or track updates in **Obtainium**).  
+Privacy Policy: https://vitalab-dev.github.io/airplayer-privacy/
